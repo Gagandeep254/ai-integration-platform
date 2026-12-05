@@ -16,8 +16,8 @@ with its own agent, checks and tests:
 |---|---|
 | [Blog Writing Agent](https://github.com/Gagandeep254/blog-writing-agent) | SEO-ready blog posts on target length, with an editor review |
 | [LinkedIn Post Generator](https://github.com/Gagandeep254/linkedin-post-generator) | Posts with the hook before "see more" and the right length |
-| [AI Email Generator](https://github.com/Gagandeep254/ai-email-generator) | Ready-to-send emails that cover every key point |
-| [AI App Builder](https://github.com/Gagandeep254/ai-app-builder) | Streamlit apps that are run headless with every button clicked |
+| [Email Generator](https://github.com/Gagandeep254/email-generator) | Ready-to-send emails that cover every key point |
+| [App Builder](https://github.com/Gagandeep254/app-builder) | Streamlit apps that are run headless with every button clicked |
 
 The platform doesn't copy any of that code. It installs the four tools from their
 repositories as packages and adds what none of them has on its own: workflows that pass
@@ -35,7 +35,7 @@ needed. A free Groq or Gemini key works too.
 flowchart LR
     T[Topic] --> B[Blog Writing Agent<br/>article]
     B -- the article as source --> L[LinkedIn Post Generator<br/>post promoting it]
-    B -- title, summary, headings --> E[AI Email Generator<br/>announcement email]
+    B -- title, summary, headings --> E[Email Generator<br/>announcement email]
 ```
 
 The LinkedIn post is written *from the article*, so it promotes what the post actually

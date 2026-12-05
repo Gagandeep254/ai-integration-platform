@@ -136,10 +136,10 @@ def default_tools() -> dict[str, Tool]:
         "linkedin": Tool("linkedin", "LinkedIn Post Generator", "💼",
                          "Posts with the hook before 'see more' and the right length",
                          PostRequest, run_linkedin, summarize_linkedin, lambda r: r.idea),
-        "email": Tool("email", "AI Email Generator", "✉️",
+        "email": Tool("email", "Email Generator", "✉️",
                       "Ready-to-send emails that cover every key point",
                       EmailRequest, run_email, summarize_email, lambda r: r.purpose),
-        "app": Tool("app", "AI App Builder", "🛠️",
+        "app": Tool("app", "App Builder", "🛠️",
                     "Working Streamlit apps, run headless with every button clicked",
                     BuildRequest, run_app, summarize_app, lambda r: r.idea, minutes="4-8"),
     }

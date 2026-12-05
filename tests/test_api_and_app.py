@@ -96,7 +96,7 @@ def test_ui_open_button_goes_to_the_tool(monkeypatch, tmp_path):
     at = _ui(monkeypatch, tmp_path).run()
     next(b for b in at.button if b.key == "open-email").click().run()
     assert not at.exception and at.sidebar.radio[0].value == "email"
-    assert at.title[0].value.endswith("AI Email Generator")
+    assert at.title[0].value.endswith("Email Generator")
 
 
 def test_ui_history_shows_finished_jobs_of_every_kind(monkeypatch, tmp_path):

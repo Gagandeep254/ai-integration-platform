@@ -14,8 +14,8 @@ dependencies = [
     # the four tools, each from its own repository
     "blog-writing-agent @ git+https://github.com/Gagandeep254/blog-writing-agent.git",
     "linkedin-post-agent @ git+https://github.com/Gagandeep254/linkedin-post-generator.git",
-    "ai-email-generator @ git+https://github.com/Gagandeep254/ai-email-generator.git",
-    "ai-app-builder @ git+https://github.com/Gagandeep254/ai-app-builder.git",
+    "email-generator @ git+https://github.com/Gagandeep254/email-generator.git",
+    "app-builder @ git+https://github.com/Gagandeep254/app-builder.git",
     "pydantic>=2.6",
     "python-dotenv>=1.0",
     "fastapi>=0.110,<0.137",  # 0.16x telemetry breaks with opentelemetry-api 1.46
