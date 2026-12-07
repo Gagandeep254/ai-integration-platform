@@ -27,6 +27,16 @@ anything, a history of every result, and one API and one web app for all of it.
 Everything runs on your own machine with [Ollama](https://ollama.com), so no API key is
 needed. A free Groq or Gemini key works too.
 
+## Screenshots
+
+From the web app on my laptop with `qwen2.5:1.5b` through Ollama. The history shows a real Content Launch Kit run: all three steps finished in about ten minutes with an average score of 91/100.
+
+![Home: the four tools, the two workflows and the job stats](docs/images/home.png)
+
+| The Content Launch Kit form | A finished job in the history |
+|---|---|
+| ![Content Launch Kit](docs/images/launch-kit.png) | ![History](docs/images/history.png) |
+
 ## Workflows
 
 **Content Launch Kit**: one topic in, three pieces out.
@@ -156,8 +166,8 @@ result models with fake runs, so no model is needed. CI runs them on Python 3.11
 
 ## Limitations
 
-- With a small local model on a CPU, the Content Launch Kit takes 15 to 25 minutes (my
-  last run took 24 minutes and scored 91/100). A free Groq key brings that down to a
+- With a small local model on a CPU, the Content Launch Kit takes 10 to 25 minutes (my
+  last two runs took 24 and 10 minutes, and both scored 91/100). A free Groq key brings that down to a
   minute or two.
 - Jobs run one at a time. That's right for one local model, but a hosted setup with
   several users would want a real queue (Redis or Celery) instead of a thread.
